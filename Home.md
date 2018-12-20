@@ -1,4 +1,3 @@
-What if they ally to two jobs
 
 Posting Title*
 Posting Title*
@@ -120,11 +119,14 @@ src='https://app.hirevue.com/integrations/widgets/evaluator.js'>
     showOnlyOne: true
 });
 
-Benefits of using emails in HireVue vs ATS
-How does approval process work in HireVue? How many people need to approve? Is there master approver?
-Is the evaluator link for a specific evaluator? https://mbistaffing.hirevue.com/#/evaluator/?evi=[id]
-What are widgets? https://app.hirevue.com/debug/widgets/
-Live example of HireVue
+### Questions
+* Benefits of using emails in HireVue vs ATS
+* How does approval process work in HireVue? How many people need to approve? Is there master approver?
+* Is the evaluator link for a specific evaluator? https://mbistaffing.hirevue.com/#/evaluator/?evi=[id]
+* What are widgets? https://app.hirevue.com/debug/widgets/
+* Live example of HireVue
+* What if they apply to two jobs
+
 
 https://github.com/sruthi2498/placement_portal/tree/9f40ba1f128e938ad5864cce0fcf911028612a8e/data/CompanyInterviewExperience
 
