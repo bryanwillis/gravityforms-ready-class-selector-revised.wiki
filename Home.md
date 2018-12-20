@@ -1,59 +1,39 @@
 
 Posting Title*
-Posting Title*
 Client Name*
-Job Opening ID	
+Job Opening ID
 
-Retrieve active jobs
+## Retrieve active jobs
 
-GET /api/v1/positions/?qf=[!isArchived][!isDraft][!dueDate:before:2019-01-01]
+`GET /api/v1/positions/?qf=[!isArchived][!isDraft][!dueDate:before:2019-01-01]`
 
-100 records in a single API call
 
-The value for lastModifiedTime parameter should be in yyyy-MM-dd HH:mm:ss format.
 
+
+**Filter these candidates**   
+Email Opt Out = false
+Is Locked = false
+Is Unqualified = false
+Candidate Status = Associated
+              
+CANDIDATEID or Candidate ID
 
              
-                "val": "Email Opt Out",
-                "content": "false"
-              
-                "val": "Is Locked",
-                "content": "false"
-              
-                "val": "Is Unqualified",
-                "content": "false"
-              
-                "val": "Candidate Status",
-                "content": "Associated"
-              
-                "val": "CANDIDATEID",
-                "content": "473737000000551093"
-              
-                "val": "Candidate ID",
-                "content": "MBI_1374_CAND"
-             
-                "val": "First Name",
-                "content": "Saleem"
-              
-                "val": "Last Name",
-                "content": "Bek"
-             
-                "val": "Email",
-                "content": "saleem.khairbek@gmail.com"
-      
-                "val": "Mobile",
-                "content": "779-777-9270"
+First Name           
+Last Name
+Email
+Mobile
 
-                "val": "Created Time",
-                "content": "2018-09-15 03:34:27"
 
-                "val": "Updated On",
-                "content": "2018-09-15 03:34:27"
-              
-                "val": "Last Activity Time",
-                "content": "2018-09-15 03:34:28"
-              
-JOBOPENINGID
+
+Send status change notifications when candidates have taken interview
+POST /api/v1/accounts/[id]/notifications/
+{
+  "url": "[Endpoint URL that notifications to be sent to]",
+  "type": "https"
+}
+interviewFinished (candidate has completed interview)
+decisionSubmitted (evaluator has selected yes | no | maybe recommendation)
 
 
 Fetch the candidates that have applied since the last API call. Below example uses All fields. If this is not required, use `Candidates(Last Name,Website,Email,etc)`
@@ -107,6 +87,7 @@ At this point, a Zoho Recruit Workflow is triggered that changes the candidate s
 * If review is done in Zoho - A task will get created for the main Recruiter to review. If they like the candidate they change their status, to "Approved by Recruiter". This will trigger a Workflow that will email "Recruiting Evaluators" listed for the job. The evaluator has 24 hours to review the candidate(s) and determine if they want to schedule an interview. This status is sent back to Zoho which updates the candidates status as either "Video Evaluation Approved for Interview" or "Video Evaluation Rejected for Interview". If approved, the candidate will receive an email letting them know. If the Interviewer is connected to the Hirevue Scheduling Platform then a link will be included in the email asking them to schedule a time otherwise the MBI scheduler will reach out to schedule a time. The Recruiter - Account Manager also gets a task assigned to follow up on this and reach out to the candidate by phone within 24 hours. If rejected, the Recruiter - Account Manager is assigned a task to call the candidate and let them know. If it's noted that the candidate just wasn't a good fit for this role, they are asked on the call if they'd like to be considered for future/other roles.
 * If done in HireVue - TBD
 
+```javascript
 <script id='hv-evaluator-script' type='text/javascript'
 src='https://app.hirevue.com/integrations/widgets/evaluator.js'>
 </script>
@@ -118,6 +99,8 @@ src='https://app.hirevue.com/integrations/widgets/evaluator.js'>
     interviewId : [iid],
     showOnlyOne: true
 });
+</script>
+```
 
 ### Questions
 * Benefits of using emails in HireVue vs ATS
@@ -127,6 +110,8 @@ src='https://app.hirevue.com/integrations/widgets/evaluator.js'>
 * Live example of HireVue
 * What if they apply to two jobs
 
+
+https://recruit.zoho.com/recruit/ShowDetails.do?module=Leads&clearCache=false&toolTip=Home&isload=true
 
 https://github.com/sruthi2498/placement_portal/tree/9f40ba1f128e938ad5864cce0fcf911028612a8e/data/CompanyInterviewExperience
 
