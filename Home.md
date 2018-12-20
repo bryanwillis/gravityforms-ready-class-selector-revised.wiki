@@ -102,17 +102,28 @@ Once we have the id of the completed interview, a like can be created like this:
 
 `https://mbistaffing.hirevue.com/#/evaluator/?evi=[id]`
 
-This URL is pushed back to Zoho Recruit for the candidate.
+This URL is pushed back to Zoho Recruit and saved to the candidate record.
 
 At this point, a Zoho Recruit Workflow is triggered that changes the candidate status to "Video Evaluation Submitted". The Recruiter - Account Manager evaluates the candidate. Review/Evaluation can be done in Zoho or HireVue, we just need to determine which makes more sense for Recruiter - Account Manager. 
 * If review is done in Zoho - A task will get created for the main Recruiter to review. If they like the candidate they change their status, to "Approved by Recruiter". This will trigger a Workflow that will email "Recruiting Evaluators" listed for the job. The evaluator has 24 hours to review the candidate(s) and determine if they want to schedule an interview. This status is sent back to Zoho which updates the candidates status as either "Video Evaluation Approved for Interview" or "Video Evaluation Rejected for Interview". If approved, the candidate will receive an email letting them know. If the Interviewer is connected to the Hirevue Scheduling Platform then a link will be included in the email asking them to schedule a time otherwise the MBI scheduler will reach out to schedule a time. The Recruiter - Account Manager also gets a task assigned to follow up on this and reach out to the candidate by phone within 24 hours. If rejected, the Recruiter - Account Manager is assigned a task to call the candidate and let them know. If it's noted that the candidate just wasn't a good fit for this role, they are asked on the call if they'd like to be considered for future/other roles.
 * If done in HireVue - TBD
 
-
+<script id='hv-evaluator-script' type='text/javascript'
+src='https://app.hirevue.com/integrations/widgets/evaluator.js'>
+</script>
+<script type-'text/javascript'>
+  HvWidgets.Evaluator.init({
+    sessionId : '[session id]',
+    targetId : 'hv-evaluator',
+    positionId : [pid],
+    interviewId : [iid],
+    showOnlyOne: true
+});
 
 Benefits of using emails in HireVue vs ATS
 How does approval process work in HireVue? How many people need to approve? Is there master approver?
-
+Is the evaluator link for a specific evaluator? https://mbistaffing.hirevue.com/#/evaluator/?evi=[id]
+What are widgets? https://app.hirevue.com/debug/widgets/
 
 
 
