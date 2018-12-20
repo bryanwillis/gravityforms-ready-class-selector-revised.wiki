@@ -124,8 +124,11 @@ Benefits of using emails in HireVue vs ATS
 How does approval process work in HireVue? How many people need to approve? Is there master approver?
 Is the evaluator link for a specific evaluator? https://mbistaffing.hirevue.com/#/evaluator/?evi=[id]
 What are widgets? https://app.hirevue.com/debug/widgets/
+Live example of HireVue
 
+https://github.com/sruthi2498/placement_portal/tree/9f40ba1f128e938ad5864cce0fcf911028612a8e/data/CompanyInterviewExperience
 
-
-
-
+https://azuremarketplace.microsoft.com/en-us/marketplace/apps/aad.hirevue?tab=Overview
+https://github.com/AliaElKattan/survivalofthebestfit/blob/master/Survival%20Of%20the%20Best%20Fit%20-%20User%20Experience.pdf
+https://github.com/searchads/martech/wiki/Marketing-technology-landscape-2017-%5B6%5D-Management
+https://github.com/kentsommer/kentsommer.github.io/blob/77e73f5f93eb68037972424c91df35e63f0915ab/post/hirevue-misapplied-machine-learning/index.html
