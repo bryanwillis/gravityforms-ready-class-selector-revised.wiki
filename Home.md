@@ -104,13 +104,14 @@ Once we have the id of the completed interview, a like can be created like this:
 
 This URL is pushed back to Zoho Recruit for the candidate.
 
-At this point, a Zoho Recruit Workflow is triggered that changes the candidate status to "Ready for Recruiter Evaluation". The Recruiter - Account Manager evaluates the candidate. Review/Evaluation can be done in Zoho or HireVue, we just need to determine which makes more sense for Recruiter - Account Manager. After this occurs the 
+At this point, a Zoho Recruit Workflow is triggered that changes the candidate status to "Video Evaluation Submitted". The Recruiter - Account Manager evaluates the candidate. Review/Evaluation can be done in Zoho or HireVue, we just need to determine which makes more sense for Recruiter - Account Manager. 
+* If review is done in Zoho - A task will get created for the main Recruiter to review. If they like the candidate they change their status, to "Approved by Recruiter". This will trigger a Workflow that will email "Recruiting Evaluators" listed for the job. The evaluator has 24 hours to review the candidate(s) and determine if they want to schedule an interview. This status is sent back to Zoho which updates the candidates status as either "Video Evaluation Approved for Interview" or "Video Evaluation Rejected for Interview". If approved, the candidate will receive an email letting them know. If the Interviewer is connected to the Hirevue Scheduling Platform then a link will be included in the email asking them to schedule a time otherwise the MBI scheduler will reach out to schedule a time. The Recruiter - Account Manager also gets a task assigned to follow up on this and reach out to the candidate by phone within 24 hours. If rejected, the Recruiter - Account Manager is assigned a task to call the candidate and let them know. If it's noted that the candidate just wasn't a good fit for this role, they are asked on the call if they'd like to be considered for future/other roles.
+* If done in HireVue - TBD
 
-emails evaluators to inform them that a candidate is ready for evaluation.
 
 
 Benefits of using emails in HireVue vs ATS
-
+How does approval process work in HireVue? How many people need to approve? Is there master approver?
 
 
 
